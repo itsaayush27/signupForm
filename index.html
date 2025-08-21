@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+</style>
+
+</head>
+<body>
+    
+
+    <main class="mainContainer">
+        <h1 class="heading">Signup</h1>
+        <form action method="post" class="signupForm">
+            <input type="text" class="inputField" id="name" placeholder="Full Name" required>
+
+            <input type="email" class="inputField" id="email" placeholder="Email" required>
+             <p id="emailError" style="color:red; font-size:13px;"></p>
+
+            <input type="password" class="inputField" id="password" placeholder="Password" required>
+            <p id="passwordError" style="color:red; font-size:13px;"></p>
+
+            <input type="password" class="inputField" id="confirm-password" placeholder="Confirm Password" required>
+            <p id="confirmPasswordError" style="color:red; font-size:13px;"></p>
+
+            <input type="date" class="inputField" id="dob" placeholder="dd-mm-yyyy" required>
+
+            <div class="radio-group">
+            <input type="radio"  id="student" name="role" value="student" required>
+            <label for="student">Student</label>
+
+            <input type="radio" id="employee" name="role" value="employee" required>
+            <label for="employee">Employee</label>
+            </div>
+
+            <div class="check-box">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to all the Terms and conditions</label>
+            </div>
+
+            <button type="submit">Signup</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
